@@ -4,7 +4,7 @@ Discord voice module patcher - stereo patch untuk Discord (Discord / PTB / Canar
 
 ## Download
 
-Ambil `DisctreoInjector.exe` dari halaman [Releases](https://github.com/justfarissss/Disctreo/releases).
+Ambil `DisctreoInjector.exe` dari halaman [Releases](https://github.com/Kamar-Musik-Studio/Disctreo/releases).
 
 ## Cara pakai
 
@@ -22,3 +22,4 @@ Ambil `DisctreoInjector.exe` dari halaman [Releases](https://github.com/justfari
 ## Credits
 
 F4R1S
+
