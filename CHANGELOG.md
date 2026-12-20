@@ -1,9 +1,14 @@
 ﻿# Changelog
 
+## v1.0.1
+
+- English UI, log messages, README and CHANGELOG
+- Version label at the bottom of the window
+
 ## v1.0.0
 
-- Rilis pertama Disctreo Injector (Rust)
-- Patch otomatis module `discord_voice` untuk Discord / PTB / Canary
-- Backup otomatis + tombol RESTORE
-- Restart Discord otomatis setelah patch
-- UI custom dark transparent dengan console log
+- Initial release of Disctreo Injector (Rust)
+- Automatic `discord_voice` module patching for Discord / PTB / Canary
+- Automatic backup + RESTORE button
+- Automatic Discord restart after patching
+- Custom dark transparent UI with console log
