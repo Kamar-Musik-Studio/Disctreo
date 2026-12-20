@@ -1,5 +1,10 @@
 ﻿# Changelog
 
+## v1.0.2
+
+- Automatic update check against GitHub Releases at startup
+- UPDATE button downloads the new build, swaps the exe and restarts the app
+
 ## v1.0.1
 
 - English UI, log messages, README and CHANGELOG
@@ -12,3 +17,4 @@
 - Automatic backup + RESTORE button
 - Automatic Discord restart after patching
 - Custom dark transparent UI with console log
+
