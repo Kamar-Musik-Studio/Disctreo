@@ -1,20 +1,30 @@
-﻿# Changelog
+# Changelog
 
-## v1.0.2
+All notable changes to Disctreo are documented here.
 
-- Automatic update check against GitHub Releases at startup
-- UPDATE button downloads the new build, swaps the exe and restarts the app
+## v1.0.3 - unreleased
 
-## v1.0.1
+### Fixed
+- The `Source` link in the injector footer now opens the GitHub repository; it
+  relied on eframe's URL handling, which did not fire.
 
-- English UI, log messages, README and CHANGELOG
-- Version label at the bottom of the window
+## v1.0.2 - 2026-12-20
 
-## v1.0.0
+### Added
+- Automatic update check against GitHub Releases at startup.
+- `UPDATE` button: downloads the new build, swaps the exe and restarts the app.
 
-- Initial release of Disctreo Injector (Rust)
-- Automatic `discord_voice` module patching for Discord / PTB / Canary
-- Automatic backup + RESTORE button
-- Automatic Discord restart after patching
-- Custom dark transparent UI with console log
+## v1.0.1 - 2026-12-20
 
+### Changed
+- English UI, log messages, README and CHANGELOG.
+- Version label at the bottom of the window.
+
+## v1.0.0 - 2026-12-20
+
+### Added
+- Initial release of the Disctreo Injector (Rust).
+- Automatic `discord_voice` module patching for Discord / PTB / Canary.
+- Automatic backup and a `RESTORE` button.
+- Automatic Discord restart after patching.
+- Custom dark, transparent UI with a console log.
