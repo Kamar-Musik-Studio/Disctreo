@@ -1,0 +1,35 @@
+name: Announce release on Discord
+
+on:
+  release:
+    types: [published]
+
+permissions: {}
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post the release to the Discord webhook
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          NAME: ${{ github.event.release.name }}
+          TAG: ${{ github.event.release.tag_name }}
+          URL: ${{ github.event.release.html_url }}
+          BODY: ${{ github.event.release.body }}
+        run: |
+          set -euo pipefail
+          if [ -z "${WEBHOOK}" ]; then
+            echo "DISCORD_WEBHOOK secret is not set; skipping."
+            exit 0
+          fi
+          dl="https://github.com/${{ github.repository }}/releases/download/${TAG}/DisctreoInjector.exe"
+          payload=$(jq -n \
+            --arg title "${NAME:-$TAG}" \
+            --arg url "$URL" \
+            --arg desc "$BODY" \
+            --arg tag "$TAG" \
+            --arg dl "$dl" \
+            '{username: "Disctreo", allowed_mentions: {parse: []}, embeds: [{author: {name: ("Disctreo - " + $tag), url: $url}, title: $title, url: $url, description: ($desc[0:3400]), color: 1960374, fields: [{name: "Download", value: ("[DisctreoInjector.exe " + $tag + "](" + $dl + ")\n[semua rilis](" + $url + ")"), inline: false}], footer: {text: "KM Studio Production - Dev by F4R1S"}}]}')
+          curl -fsS -H "Content-Type: application/json" -d "$payload" "${WEBHOOK}?wait=true"
+          echo "Release announced."
