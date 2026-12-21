@@ -1,27 +1,99 @@
-﻿# Disctreo
+<div align="center">
 
-Discord voice module patcher - stereo patch for Discord (Discord / PTB / Canary).
+# Disctreo
 
-## Download
+**Discord Stereo** - real stereo voice in the regular Discord client.
 
-Grab `DisctreoInjector.exe` from the [Releases](https://github.com/Kamar-Musik-Studio/Disctreo/releases) page.
+[![Platform](https://img.shields.io/badge/platform-Windows%20x64-1DE9B6?style=flat-square)](#)
+[![Discord](https://img.shields.io/badge/Discord-Stable%20%C2%B7%20PTB%20%C2%B7%20Canary-5865F2?style=flat-square&logo=discord&logoColor=white)](#)
+[![Release](https://img.shields.io/github/v/release/Kamar-Musik-Studio/Disctreo?color=1DE9B6&style=flat-square&label=release)](https://github.com/Kamar-Musik-Studio/Disctreo/releases)
 
-## Usage
+</div>
 
-1. Run `DisctreoInjector.exe`
-2. Pick the target client: Discord / DiscordPTB / DiscordCanary
-3. Press **PATCH** - Discord is closed automatically, the payload is downloaded and installed, then Discord is reopened
-4. If voice breaks, press **RESTORE** to bring back the original module from backup
+---
+
+**Disctreo** patches Discord's voice module so your microphone keeps its
+2-channel stereo instead of the mono downmix the client normally sends. It is
+the sibling of [DPS](https://github.com/Kamar-Musik-Studio/DPS): DPS targets
+**Discord Phoenix**, Disctreo targets the **regular Discord client**.
+
+## What it does
+
+- Patches the `discord_voice` module for Discord Stable, PTB and Canary
+- Keeps a backup of the original module and restores it with one click
+- Small dark injector with a client picker, live log and `PATCH` / `RESTORE`
+- Checks GitHub Releases for updates and updates itself
+
+## Supported
+
+| | |
+| --- | --- |
+| Client | **Discord** - Stable, PTB, Canary |
+| OS | Windows 10 / 11 x64 |
+
+Not for Discord Phoenix - that is [DPS](https://github.com/Kamar-Musik-Studio/DPS).
+
+## Download and use
+
+1. Get `DisctreoInjector.exe` from the **[Releases](https://github.com/Kamar-Musik-Studio/Disctreo/releases)** page.
+2. Run it and pick the target client (Discord, PTB or Canary).
+3. Press **PATCH**: Discord is closed, the payload is downloaded and installed,
+   then Discord is reopened.
+4. If voice breaks, press **RESTORE** to bring back the original module.
+
+## Injector controls
+
+| Control | What it does |
+| --- | --- |
+| `TARGET CLIENT` | Which Discord install to patch: Discord, PTB or Canary |
+| `BUILD VERSION` | The installed build of the selected client |
+| `PATCH` | Closes Discord, installs the patched voice module, reopens it |
+| `RESTORE` | Restores the original module from the backup |
+| `Restart Discord after patch` | Reopens Discord automatically when checked |
+| `UPDATE` | Appears when a newer release exists; downloads and restarts the injector |
 
 ## Notes
 
-- Backups are stored in `%LOCALAPPDATA%\DisctreoInjector\backups`
-- The payload is fetched automatically from the Disctreo server
-- Windows 10 / 11 (64-bit)
+- Backups live in `%LOCALAPPDATA%\DisctreoInjector\backups`.
+- The payload is fetched automatically from the Disctreo server.
+- Only Discord's voice module is touched.
+
+## FAQ
+
+**Does it work with Discord Phoenix?**
+No. Phoenix is covered by [DPS](https://github.com/Kamar-Musik-Studio/DPS);
+Disctreo targets the regular Discord client.
+
+**Do my friends need it too?**
+No. Only the sender needs it. Listeners hear stereo if their device and
+headset support it.
+
+**Does it modify Discord files?**
+Yes - it replaces the `discord_voice` module, which is why it keeps a backup.
+`RESTORE` puts the original back.
+
+**Will it survive Discord updates?**
+A Discord update can replace the patched module. If stereo stops working, run
+`PATCH` again.
+
+**Why is it mono?**
+The input device is mono. Set the Windows recording device to 2 channels /
+48 kHz, then patch and retry.
+
+## Troubleshooting
+
+- **Discord won't start after patching** - run `RESTORE`, or reinstall Discord.
+- **No stereo** - check the Windows recording device is 2ch/48 kHz.
+- **Antivirus warns** - the injector replaces files inside Discord, so a
+  warning is expected. Only allow it if you downloaded it from this repo's
+  Releases page.
+
+## Links
+
+- GitHub: https://github.com/Kamar-Musik-Studio
 
 ## Credits
 
 - **KM Studio Production** - publisher
 - **F4R1S** - developer
 - Source: https://github.com/Kamar-Musik-Studio/Disctreo
-
