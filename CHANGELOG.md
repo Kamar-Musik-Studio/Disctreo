@@ -2,6 +2,11 @@
 
 All notable changes to Disctreo are documented here.
 
+## v1.1.2 - 2026-12-21
+
+### Fixed
+- The icon corners were opaque white instead of transparent.
+
 ## v1.1.1 - 2026-12-21
 
 ### Changed
