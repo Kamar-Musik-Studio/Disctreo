@@ -2,7 +2,11 @@
 
 All notable changes to Disctreo are documented here.
 
-## v1.0.3 - unreleased
+## v1.1.0 - 2026-12-21
+
+### Added
+- Discord Development is now a patch target, next to Stable, PTB and Canary.
+- The Disctreo icon is shown in the README.
 
 ### Fixed
 - The `Source` link in the injector footer now opens the GitHub repository; it
