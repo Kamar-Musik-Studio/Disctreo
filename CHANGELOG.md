@@ -2,6 +2,11 @@
 
 All notable changes to Disctreo are documented here.
 
+## v1.1.3 - 2026-12-21
+
+### Changed
+- The injector log no longer shows file paths. It reports the client and module names only (`Targeting: DiscordCanary voice module`, `Backing up discord_voice-2`), so the install and backup locations are not exposed.
+
 ## v1.1.2 - 2026-12-21
 
 ### Fixed
