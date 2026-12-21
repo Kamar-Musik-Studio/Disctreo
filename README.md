@@ -21,4 +21,7 @@ Grab `DisctreoInjector.exe` from the [Releases](https://github.com/Kamar-Musik-S
 
 ## Credits
 
-F4R1S
+- **KM Studio Production** - publisher
+- **F4R1S** - developer
+- Source: https://github.com/Kamar-Musik-Studio/Disctreo
+
