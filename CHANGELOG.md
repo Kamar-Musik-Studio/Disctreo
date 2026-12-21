@@ -2,6 +2,11 @@
 
 All notable changes to Disctreo are documented here.
 
+## v1.1.1 - 2026-12-21
+
+### Changed
+- New Disctreo icon (dark disc with a teal ring, a teal bar and two white level pills), used by the app, the README and the Discord release announcement.
+
 ## v1.1.0 - 2026-12-21
 
 ### Added
