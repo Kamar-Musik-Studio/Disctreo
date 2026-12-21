@@ -1,11 +1,13 @@
 <div align="center">
 
+<img src="assets/icon.png" width="32" alt="Disctreo icon" />
+
 # Disctreo
 
 **Discord Stereo** - real stereo voice in the regular Discord client.
 
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-1DE9B6?style=flat-square)](#)
-[![Discord](https://img.shields.io/badge/Discord-Stable%20%C2%B7%20PTB%20%C2%B7%20Canary-5865F2?style=flat-square&logo=discord&logoColor=white)](#)
+[![Discord](https://img.shields.io/badge/Discord-Stable%20%C2%B7%20PTB%20%C2%B7%20Canary%20%C2%B7%20Development-5865F2?style=flat-square&logo=discord&logoColor=white)](#)
 [![Release](https://img.shields.io/github/v/release/Kamar-Musik-Studio/Disctreo?color=1DE9B6&style=flat-square&label=release)](https://github.com/Kamar-Musik-Studio/Disctreo/releases)
 
 </div>
@@ -19,7 +21,7 @@ the sibling of [DPS](https://github.com/Kamar-Musik-Studio/DPS): DPS targets
 
 ## What it does
 
-- Patches the `discord_voice` module for Discord Stable, PTB and Canary
+- Patches the `discord_voice` module for Discord Stable, PTB, Canary and Development
 - Keeps a backup of the original module and restores it with one click
 - Small dark injector with a client picker, live log and `PATCH` / `RESTORE`
 - Checks GitHub Releases for updates and updates itself
@@ -28,7 +30,7 @@ the sibling of [DPS](https://github.com/Kamar-Musik-Studio/DPS): DPS targets
 
 | | |
 | --- | --- |
-| Client | **Discord** - Stable, PTB, Canary |
+| Client | **Discord** - Stable, PTB, Canary, Development |
 | OS | Windows 10 / 11 x64 |
 
 Not for Discord Phoenix - that is [DPS](https://github.com/Kamar-Musik-Studio/DPS).
@@ -36,7 +38,7 @@ Not for Discord Phoenix - that is [DPS](https://github.com/Kamar-Musik-Studio/DP
 ## Download and use
 
 1. Get `DisctreoInjector.exe` from the **[Releases](https://github.com/Kamar-Musik-Studio/Disctreo/releases)** page.
-2. Run it and pick the target client (Discord, PTB or Canary).
+2. Run it and pick the target client (Discord, PTB, Canary or Development).
 3. Press **PATCH**: Discord is closed, the payload is downloaded and installed,
    then Discord is reopened.
 4. If voice breaks, press **RESTORE** to bring back the original module.
@@ -45,7 +47,7 @@ Not for Discord Phoenix - that is [DPS](https://github.com/Kamar-Musik-Studio/DP
 
 | Control | What it does |
 | --- | --- |
-| `TARGET CLIENT` | Which Discord install to patch: Discord, PTB or Canary |
+| `TARGET CLIENT` | Which Discord install to patch: Discord, PTB, Canary or Development |
 | `BUILD VERSION` | The installed build of the selected client |
 | `PATCH` | Closes Discord, installs the patched voice module, reopens it |
 | `RESTORE` | Restores the original module from the backup |
