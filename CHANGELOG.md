@@ -2,6 +2,12 @@
 
 All notable changes to Disctreo are documented here.
 
+## v1.2.0 - 2026-12-21
+
+### Added
+- `RESTORE` now brings back Discord's original voice module: it checks the Authenticode signature of the installed module and of the newest backup, and when the backup is itself patched it downloads the untouched module from the Disctreo host instead.
+- The untouched module is published at `https://disctreo-host.vercel.app/discord_voice_original.zip`.
+
 ## v1.1.3 - 2026-12-21
 
 ### Changed
