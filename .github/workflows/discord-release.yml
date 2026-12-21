@@ -23,7 +23,7 @@ jobs:
             echo "DISCORD_WEBHOOK secret is not set; skipping."
             exit 0
           fi
-          icon="https://raw.githubusercontent.com/Kamar-Musik-Studio/Disctreo/main/assets/icon.png"
+          icon="https://raw.githubusercontent.com/Kamar-Musik-Studio/Disctreo/main/assets/icon.png?v=2"
           dl="https://github.com/${{ github.repository }}/releases/download/${TAG}/DisctreoInjector.exe"
           payload=$(jq -n \
             --arg title "${NAME:-$TAG}" \
