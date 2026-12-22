@@ -2,9 +2,9 @@
 
 <img src="assets/icon.png" width="64" alt="Disctreo icon" />
 
-# Disctreo
+# Disctreo - Discord Stereo
 
-**Discord Stereo** - real stereo voice in the regular Discord client.
+True stereo microphone for the regular Discord client on Windows.
 
 [![Download DisctreoInjector.exe](https://img.shields.io/badge/download-DisctreoInjector.exe-1DE9B6?style=flat-square&logo=windows&logoColor=white)](https://github.com/Kamar-Musik-Studio/Disctreo/releases/latest/download/DisctreoInjector.exe)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-1DE9B6?style=flat-square)](#)
