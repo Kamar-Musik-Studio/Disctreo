@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="assets/icon.png" width="32" alt="Disctreo icon" />
+<img src="assets/icon.png" width="64" alt="Disctreo icon" />
 
 # Disctreo
 
 **Discord Stereo** - real stereo voice in the regular Discord client.
 
+[![Download DisctreoInjector.exe](https://img.shields.io/badge/download-DisctreoInjector.exe-1DE9B6?style=flat-square&logo=windows&logoColor=white)](https://github.com/Kamar-Musik-Studio/Disctreo/releases/latest/download/DisctreoInjector.exe)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-1DE9B6?style=flat-square)](#)
 [![Discord](https://img.shields.io/badge/Discord-Stable%20%C2%B7%20PTB%20%C2%B7%20Canary%20%C2%B7%20Development-5865F2?style=flat-square&logo=discord&logoColor=white)](#)
 [![Release](https://img.shields.io/github/v/release/Kamar-Musik-Studio/Disctreo?color=1DE9B6&style=flat-square&label=release)](https://github.com/Kamar-Musik-Studio/Disctreo/releases)
+[![License](https://img.shields.io/badge/license-docs%20MIT-8C8C8C?style=flat-square)](LICENSE)
 
 </div>
 
@@ -18,6 +20,13 @@
 2-channel stereo instead of the mono downmix the client normally sends. It is
 the sibling of [DPS](https://github.com/Kamar-Musik-Studio/DPS): DPS targets
 **Discord Phoenix**, Disctreo targets the **regular Discord client**.
+
+## The problem
+
+Discord captures the microphone as a single channel - even when the input
+device has two. A stereo interface, a mixer, or a DAW chain gets folded down to
+mono, and the stereo image is lost for music, instruments, ASMR and any stereo
+effect.
 
 ## What it does
 
@@ -40,11 +49,18 @@ research notes and what a port would take.
 
 ## Download and use
 
-1. Get `DisctreoInjector.exe` from the **[Releases](https://github.com/Kamar-Musik-Studio/Disctreo/releases)** page.
+1. Download **[`DisctreoInjector.exe` (latest)](https://github.com/Kamar-Musik-Studio/Disctreo/releases/latest/download/DisctreoInjector.exe)**,
+   or pick a version from the **[Releases](https://github.com/Kamar-Musik-Studio/Disctreo/releases)** page.
 2. Run it and pick the target client (Discord, PTB, Canary or Development).
 3. Press **PATCH**: Discord is closed, the payload is downloaded and installed,
    then Discord is reopened.
 4. If voice breaks, press **RESTORE** to bring back the original module.
+
+## Updating
+
+The injector checks GitHub Releases at startup. When a newer version exists an
+`UPDATE` button appears in the footer: it downloads the new build, swaps the exe
+and restarts the injector.
 
 ## Injector controls
 
@@ -53,7 +69,7 @@ research notes and what a port would take.
 | `TARGET CLIENT` | Which Discord install to patch: Discord, PTB, Canary or Development |
 | `BUILD VERSION` | The installed build of the selected client |
 | `PATCH` | Closes Discord, installs the patched voice module, reopens it |
-| `RESTORE` | Restores the original module from the backup |
+| `RESTORE` | Restores Discord's original module (from the backup, or from the Disctreo host when the backup is itself patched) |
 | `Restart Discord after patch` | Reopens Discord automatically when checked |
 | `UPDATE` | Appears when a newer release exists; downloads and restarts the injector |
 
@@ -62,30 +78,6 @@ research notes and what a port would take.
 - Backups live in `%LOCALAPPDATA%\DisctreoInjector\backups`.
 - The payload is fetched automatically from the Disctreo server.
 - Only Discord's voice module is touched.
-- Payload contents and integrity: see [PAYLOAD.md](PAYLOAD.md).
-
-## Build from source
-
-Requires Rust (MSVC toolchain) on Windows.
-
-```powershell
-cargo build --release --locked
-```
-
-Output: `target\release\DisctreoInjector.exe`.
-
-## Security & verification
-
-- **Pinned payload hash** - `PAYLOAD_SHA256` in [`src/engine.rs`](src/engine.rs); the app refuses to install a payload that does not match.
-- **Verified updates** - the updater checks the new build against the SHA-256 digest published by GitHub for the release asset before installing it.
-- **Signed original module** - when `RESTORE` has to download Discord's untouched module, its Authenticode signature is verified before installing.
-- **Reproducible releases** - releases are built from this repository by GitHub Actions with build provenance attestations:
-
-  ```powershell
-  gh attestation verify DisctreoInjector.exe --repo Kamar-Musik-Studio/Disctreo
-  ```
-
-- The executable is currently not code-signed, so Windows SmartScreen may warn.
 
 ## FAQ
 
@@ -125,6 +117,7 @@ The input device is mono. Set the Windows recording device to 2 channels /
 
 - **KM Studio Production** - publisher
 - **F4R1S** - developer
+
 ## License
 
 The documentation in this repository is MIT - see [LICENSE](LICENSE).
