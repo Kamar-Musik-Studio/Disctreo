@@ -2,9 +2,9 @@
 
 <img src="assets/icon.png" width="64" alt="Disctreo icon" />
 
-# Disctreo - Discord Stereo 
+# Disctreo
 
-real stereo voice in the regular Discord client.
+**Discord Stereo** - real stereo voice in the regular Discord client.
 
 [![Download DisctreoInjector.exe](https://img.shields.io/badge/download-DisctreoInjector.exe-1DE9B6?style=flat-square&logo=windows&logoColor=white)](https://github.com/Kamar-Musik-Studio/Disctreo/releases/latest/download/DisctreoInjector.exe)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-1DE9B6?style=flat-square)](#)
@@ -106,6 +106,24 @@ No audio or personal data is sent anywhere.
 - **Uninstalling**: run `RESTORE` first, then delete `DisctreoInjector.exe` and
   the `%LOCALAPPDATA%\DisctreoInjector` folder.
 
+### Risk notice
+
+This notice is shown before the first use, in English and Indonesian:
+
+> This app is not designed to read, store or send your Discord token,
+> password or account data. It modifies the Discord client (voice module
+> replacement) and connects to the internet for updates or downloads.
+> Modifying the client may violate Discord's Terms of Service, and your
+> account could be restricted or blocked. Use at your own risk. Provided as
+> is, without warranty, and not affiliated with Discord.
+
+> Aplikasi ini tidak dirancang untuk membaca, menyimpan, atau mengirim token,
+> kata sandi, atau data akun Discord Anda. Aplikasi ini memodifikasi klien
+> Discord (penggantian modul suara) dan terhubung ke internet untuk pembaruan
+> atau unduhan. Modifikasi klien dapat melanggar Ketentuan Layanan Discord,
+> dan akun Anda bisa dibatasi atau diblokir. Gunakan atas risiko sendiri.
+> Disediakan apa adanya, tanpa jaminan, dan tidak berafiliasi dengan Discord.
+
 ## FAQ
 
 **Does it work with Discord Phoenix?**
@@ -138,8 +156,12 @@ The input device is mono. Set the Windows recording device to 2 channels /
 
 ## Links
 
-- Discord: https://discord.gg/CVN2e4H54A
 - GitHub: https://github.com/Kamar-Musik-Studio
+
+## Credits
+
+- **KM Studio Production** - publisher
+- **F4R1S** - developer
 
 ## License
 
