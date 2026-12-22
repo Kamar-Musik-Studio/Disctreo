@@ -89,10 +89,11 @@ connections it makes are:
 | --- | --- | --- |
 | At injector startup | `https://api.github.com/repos/Kamar-Musik-Studio/Disctreo/releases/latest` | A plain HTTPS GET for the latest version. No account or device data. |
 | When you click `UPDATE` | `https://github.com/Kamar-Musik-Studio/Disctreo/releases/download/<version>/DisctreoInjector.exe` | A plain HTTPS GET of the new injector. |
-| When you click `PATCH` | `https://disctreo-host.vercel.app/discord_voice.zip` | A plain HTTPS GET of the voice module payload. |
-| When `RESTORE` needs the original | `https://disctreo-host.vercel.app/discord_voice_original.zip` | A plain HTTPS GET of Discord's original module. |
+| When you click `PATCH` | `https://github.com/Kamar-Musik-Studio/Disctreo/releases/download/payload/discord_voice.zip` | A plain HTTPS GET of the voice module payload. |
+| When `RESTORE` needs the original | `https://github.com/Kamar-Musik-Studio/Disctreo/releases/download/payload/discord_voice_original.zip` | A plain HTTPS GET of Discord's original module. |
 
-No audio or personal data is sent anywhere.
+All connections go to GitHub - no third-party server is involved. No audio or
+personal data is sent anywhere.
 
 ## Risks and removal
 
