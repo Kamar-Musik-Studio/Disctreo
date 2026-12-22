@@ -1,0 +1,13 @@
+# Documentation only: application source is not published here.
+*
+!.gitignore
+!README.md
+!CHANGELOG.md
+!PORTING.md
+!LICENSE
+!NOTICE
+!assets/
+!assets/*.png
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml

@@ -1,0 +1,32 @@
+name: Release assets guard
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Only DisctreoInjector.exe may be published
+        env:
+          ASSETS_URL: ${{ github.event.release.assets_url }}
+          TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          names=$(curl -fsS -H "Authorization: Bearer ${TOKEN}" "${ASSETS_URL}" | jq -r '.[].name')
+          echo "assets:"
+          echo "${names:-<none>}"
+          bad=$(echo "$names" | grep -v -x -e "DisctreoInjector.exe" -e "" || true)
+          if [ -n "${bad}" ]; then
+            echo "::error::Unexpected release assets (only DisctreoInjector.exe is allowed):"
+            echo "$bad"
+            exit 1
+          fi
+          if ! echo "$names" | grep -q -x "DisctreoInjector.exe"; then
+            echo "::error::DisctreoInjector.exe is missing from this release."
+            exit 1
+          fi
