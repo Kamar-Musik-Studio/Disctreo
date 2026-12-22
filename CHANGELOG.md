@@ -2,6 +2,12 @@
 
 All notable changes to Disctreo are documented here.
 
+## v1.3.3 - 2026-12-22
+
+### Changed
+- The voice module payload and Discord's original module are now served from GitHub release assets (tag `payload`) instead of an external host. The payload stays SHA-256 pinned in the code.
+- README: network table updated, header and links aligned with DPS.
+
 ## v1.3.2 - 2026-12-22
 
 ### Added
