@@ -156,12 +156,8 @@ The input device is mono. Set the Windows recording device to 2 channels /
 
 ## Links
 
+- Discord: https://discord.gg/CVN2e4H54A
 - GitHub: https://github.com/Kamar-Musik-Studio
-
-## Credits
-
-- **KM Studio Production** - publisher
-- **F4R1S** - developer
 
 ## License
 
