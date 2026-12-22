@@ -2,6 +2,12 @@
 
 All notable changes to Disctreo are documented here.
 
+## v1.3.1 - 2026-12-22
+
+### Changed
+- `PATCH` is now transactional: the backup is verified (CRC-32 per file) before anything is modified, and a failure during install rolls the module back automatically and says so.
+- Tests: added a rollback test (a payload that fails on its second file leaves the module unchanged) and a shared lock so tests that set environment variables do not race.
+
 ## v1.3.0 - 2026-12-22
 
 ### Added
