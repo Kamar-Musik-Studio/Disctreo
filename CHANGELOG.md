@@ -2,16 +2,16 @@
 
 All notable changes to Disctreo are documented here.
 
-## v1.2.1 - 2026-12-22
+## v1.3.0 - 2026-12-22
 
 ### Added
-- Source code published in this repository: the Rust injector and `payload/index.js`.
-- GitHub Actions release workflow that builds from source and attaches build provenance attestations.
+- Module status next to the Discord version: `ORIGINAL`, `PATCHED` or `NOT FOUND`, read from the installed files.
+- Confirmation dialog before `PATCH` and `RESTORE`, explaining what will be changed and downloaded.
+- Download progress in percent, and download errors now include a retry hint.
 
 ### Changed
-- The payload is pinned by SHA-256 (`PAYLOAD_SHA256`) and verified before installing.
-- Update downloads are verified against the GitHub release asset digest.
-- Discord's original module is signature-checked before a RESTORE installs it.
+- `BUILD VERSION` is now a read-only field labelled `DISCORD VERSION`.
+- The footer link `Source` is now `GitHub`.
 
 ## v1.2.0 - 2026-12-21
 
