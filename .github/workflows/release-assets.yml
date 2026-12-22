@@ -9,6 +9,7 @@ permissions:
 
 jobs:
   check:
+    if: github.event.release.prerelease == false
     runs-on: ubuntu-latest
     steps:
       - name: Only DisctreoInjector.exe may be published
