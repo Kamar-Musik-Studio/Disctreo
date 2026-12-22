@@ -78,6 +78,33 @@ and restarts the injector.
 - Backups live in `%LOCALAPPDATA%\DisctreoInjector\backups`.
 - The payload is fetched automatically from the Disctreo server.
 - Only Discord's voice module is touched.
+- The injector runs without administrator rights (`asInvoker`).
+
+## Network connections
+
+Disctreo has no telemetry and never uploads your files or audio. The
+connections it makes are:
+
+| When | Address | What is sent |
+| --- | --- | --- |
+| At injector startup | `https://api.github.com/repos/Kamar-Musik-Studio/Disctreo/releases/latest` | A plain HTTPS GET for the latest version. No account or device data. |
+| When you click `UPDATE` | `https://github.com/Kamar-Musik-Studio/Disctreo/releases/download/<version>/DisctreoInjector.exe` | A plain HTTPS GET of the new injector. |
+| When you click `PATCH` | `https://disctreo-host.vercel.app/discord_voice.zip` | A plain HTTPS GET of the voice module payload. |
+| When `RESTORE` needs the original | `https://disctreo-host.vercel.app/discord_voice_original.zip` | A plain HTTPS GET of Discord's original module. |
+
+No audio or personal data is sent anywhere.
+
+## Risks and removal
+
+- **Discord account**: modifying the Discord client can be treated as a Terms
+  of Service violation, and account sanctions are possible. Use it at your own
+  risk.
+- **Antivirus**: replacing files inside Discord can trigger heuristic
+  warnings. Only run builds from this repository's Releases page.
+- **Restoring**: `RESTORE` puts Discord's original module back. Backups are in
+  `%LOCALAPPDATA%\DisctreoInjector\backups`.
+- **Uninstalling**: run `RESTORE` first, then delete `DisctreoInjector.exe` and
+  the `%LOCALAPPDATA%\DisctreoInjector` folder.
 
 ## FAQ
 
