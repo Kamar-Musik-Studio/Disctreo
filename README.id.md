@@ -35,7 +35,7 @@ Jalankan `RESTORE` dulu, lalu hapus `DisctreoInjector.exe` dan folder `%LOCALAPP
 ## Koneksi jaringan
 
 - Pemeriksaan update dan unduhan update: GitHub (`api.github.com`, `github.com`).
-- Payload saat PATCH dan modul original saat RESTORE: `disctreo-host.vercel.app`.
+- Payload saat PATCH dan modul original saat RESTORE: aset release GitHub `Kamar-Musik-Studio/Disctreo` (tag `payload`).
 
 Tidak ada audio atau data pribadi yang dikirim.
 
