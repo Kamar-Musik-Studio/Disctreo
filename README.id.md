@@ -2,9 +2,9 @@
 
 <img src="assets/icon.png" width="64" alt="Ikon Disctreo" />
 
-# Disctreo
+# Disctreo - Discord Stereo
 
-**Discord Stereo** - suara stereo asli di klien Discord biasa.
+Mikrofon stereo asli untuk klien Discord biasa di Windows.
 
 </div>
 
