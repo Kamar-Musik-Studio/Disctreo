@@ -2,6 +2,12 @@
 
 All notable changes to Disctreo are documented here.
 
+## v1.3.2 - 2026-12-22
+
+### Added
+- Risk notice and consent dialog before the first patch: the checkbox starts unticked, `Continue` stays disabled until it is ticked, and `Cancel` changes nothing. The consent is stored locally with the notice version and shown again when the text changes. `RESTORE` works without consent.
+- `README.id.md` (Indonesian README), and the notice text in the README.
+
 ## v1.3.1 - 2026-12-22
 
 ### Changed
