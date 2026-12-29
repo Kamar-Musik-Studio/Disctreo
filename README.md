@@ -33,6 +33,9 @@ effect.
 - Patches the `discord_voice` module for Discord Stable, PTB, Canary and Development
 - Keeps a backup of the original module and restores it with one click
 - Small dark injector with a client picker, live log and `PATCH` / `RESTORE`
+- Detects **Discord Phoenix** and points you to [DPS](https://github.com/Kamar-Musik-Studio/DPS) instead - `PATCH` is disabled while Phoenix is installed for the selected client
+- English / Indonesian interface switch (`EN` / `ID` in the footer)
+- `COPY LOG` and `OPEN FOLDER` buttons for diagnostics and bug reports
 - Checks GitHub Releases for updates and updates itself
 
 ## Supported
@@ -72,6 +75,9 @@ and restarts the injector.
 | `RESTORE` | Restores Discord's original module (from the backup, or from the Disctreo host when the backup is itself patched) |
 | `Restart Discord after patch` | Reopens Discord automatically when checked |
 | `UPDATE` | Appears when a newer release exists; downloads and restarts the injector |
+| `COPY LOG` | Copies the log text to the clipboard |
+| `OPEN FOLDER` | Opens `%LOCALAPPDATA%\DisctreoInjector` (backups, cache, settings) |
+| `EN` / `ID` | Footer language switch for the interface; saved as `language.txt` |
 
 ## Notes
 
@@ -129,7 +135,8 @@ This notice is shown before the first use, in English and Indonesian:
 
 **Does it work with Discord Phoenix?**
 No. Phoenix is covered by [DPS](https://github.com/Kamar-Musik-Studio/DPS);
-Disctreo targets the regular Discord client.
+Disctreo targets the regular Discord client. When Discord Phoenix is installed
+for the selected client, Disctreo shows a notice and disables `PATCH`.
 
 **Do my friends need it too?**
 No. Only the sender needs it. Listeners hear stereo if their device and
@@ -154,6 +161,12 @@ The input device is mono. Set the Windows recording device to 2 channels /
 - **Antivirus warns** - the injector replaces files inside Discord, so a
   warning is expected. Only allow it if you downloaded it from this repo's
   Releases page.
+
+## Documents
+
+- [SECURITY.md](SECURITY.md) - how to report a security problem privately
+- [PRIVACY.md](PRIVACY.md) - what is stored locally and which connections are made
+- [TERMS.md](TERMS.md) - terms of use
 
 ## Links
 

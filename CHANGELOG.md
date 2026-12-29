@@ -2,6 +2,18 @@
 
 All notable changes to Disctreo are documented here.
 
+## v1.3.4 - 2026-12-29
+
+### Added
+- Discord Phoenix detection: when a `phoenix-*` install is found for the selected client, a notice with a link to DPS is shown and `PATCH` is disabled (`RESTORE` stays available). This avoids patching an Electron install that Discord no longer runs.
+- Interface language switch `EN` / `ID` in the footer, saved in `%LOCALAPPDATA%\DisctreoInjector\language.txt`. All UI and log text is translated.
+- `COPY LOG` button (copies the log text to the Windows clipboard) and `OPEN FOLDER` button (opens `%LOCALAPPDATA%\DisctreoInjector`) next to the log header.
+- Documentation: `SECURITY.md`, `PRIVACY.md`, `TERMS.md`, GitHub issue templates (bug report / feature request / config) and `.github/RELEASE_TEMPLATE.md`.
+
+### Changed
+- eframe is built with its `clipboard` feature so `COPY LOG` reaches the Windows clipboard.
+- The app data folder helper `engine::data_dir()` is used for consent, language and cache paths.
+
 ## v1.3.3 - 2026-12-22
 
 ### Changed

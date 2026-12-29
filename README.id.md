@@ -28,6 +28,12 @@ Versi lengkap dan terbaru ada di [README.md](README.md) (Bahasa Inggris).
 3. Tekan **PATCH**: Discord ditutup, payload diunduh dan dipasang, lalu Discord dibuka lagi.
 4. Kalau suara bermasalah, tekan **RESTORE** untuk mengembalikan modul asli.
 
+## Fitur tambahan
+
+- **Deteksi Discord Phoenix**: kalau folder `phoenix-*` ditemukan untuk klien terpilih, muncul peringatan dengan link ke [DPS](https://github.com/Kamar-Musik-Studio/DPS) dan tombol `PATCH` dinonaktifkan.
+- **Bahasa EN / ID** lewat tombol di footer (disimpan di `language.txt`).
+- **COPY LOG** dan **OPEN FOLDER** di atas kotak log: menyalin teks log dan membuka folder `%LOCALAPPDATA%\DisctreoInjector`.
+
 ## Uninstall
 
 Jalankan `RESTORE` dulu, lalu hapus `DisctreoInjector.exe` dan folder `%LOCALAPPDATA%\DisctreoInjector`.
