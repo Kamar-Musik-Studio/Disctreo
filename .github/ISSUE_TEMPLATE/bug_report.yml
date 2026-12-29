@@ -1,0 +1,64 @@
+name: Bug report
+description: Something in Disctreo does not work as expected
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not paste your Discord token, password, cookies or any personal data.**
+        Redact personal paths and names from logs before posting.
+
+        If your Discord voice is broken right now, press `RESTORE` first and mention it below.
+  - type: input
+    id: version
+    attributes:
+      label: Disctreo version
+      description: Shown in the footer of the window (for example v1.3.4)
+      placeholder: v1.3.4
+    validations:
+      required: true
+  - type: input
+    id: discord
+    attributes:
+      label: Discord build
+      description: Discord version and client (Stable / PTB / Canary / Development)
+      placeholder: "1.0.9275 - Stable"
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: MODULE status shown in the app
+      options:
+        - ORIGINAL
+        - PATCHED
+        - NOT FOUND
+        - Not shown / other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log lines
+      description: Paste the text copied with the COPY LOG button. Remove personal paths and names.
+      render: text
+  - type: input
+    id: system
+    attributes:
+      label: Windows version and GPU (optional)
+      placeholder: "Windows 11 24H2 - RTX 3060 / UHD 770"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before sending
+      options:
+        - label: This report contains no Discord token, password, cookies or other personal data.
+          required: true

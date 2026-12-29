@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: DPS - Discord Phoenix Stereo
+    url: https://github.com/Kamar-Musik-Studio/DPS
+    about: For Discord Phoenix, use DPS instead of Disctreo.
+  - name: Discord server
+    url: https://discord.gg/CVN2e4H54A
+    about: Ask questions or report a security issue privately.
+  - name: Security policy
+    url: https://github.com/Kamar-Musik-Studio/Disctreo/blob/main/SECURITY.md
+    about: How to report a security problem without posting it publicly.
